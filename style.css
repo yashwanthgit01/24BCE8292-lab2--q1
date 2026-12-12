@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #00d2ff, #d000ff);
+}
+.main {
+    width: 300px;
+    min-height: 600px;
+    background: white;
+    padding: 35px 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.input-box {
+    text-align: left;
+    margin-top: 15px;
+}
+
+.input-box label {
+    font-size: 11px;
+    color: #555;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 8px 5px;
+}
+
+.input-field i {
+    color: #aaa;
+    font-size: 13px;
+    margin-right: 10px;
+}
+
+.input-field input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 11px;
+    padding: 3px;
+}
+
+.input-field input::placeholder {
+    color: #aaa;
+}
+
+.forgot {
+    text-align: right;
+    margin-top: 8px;
+}
+
+.forgot a {
+    text-decoration: none;
+    font-size: 10px;
+    color: #777;
+}
+
+button {
+    width: 100%;
+    height: 38px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+    background: linear-gradient(to right, #30d9d1, #e000df);
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.social {
+    margin-top: 28px;
+}
+
+.social p {
+    font-size: 10px;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.icons a {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+
+.icons a:nth-child(1) {
+    background: #3b5998;
+}
+
+.icons a:nth-child(2) {
+    background: #1da1f2;
+}
+
+.icons a:nth-child(3) {
+    background: #db4437;
+}
+
+.signup {
+    margin-top: 85px;
+}
+
+.signup p {
+    font-size: 10px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.signup a {
+    text-decoration: none;
+    color: #333;
+    font-size: 10px;
+}

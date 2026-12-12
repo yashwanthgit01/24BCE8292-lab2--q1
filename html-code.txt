@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="main">
+
+        <h2>Login</h2>
+
+        <form>
+
+            <!-- Username -->
+            <div class="input-box">
+                <label>Username</label>
+
+                <div class="input-field">
+                    <i class="fa fa-user"></i>
+                    <input type="text" placeholder="Type your username" required>
+                </div>
+            </div>
+
+            <!-- Password -->
+            <div class="input-box">
+                <label>Password</label>
+
+                <div class="input-field">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" placeholder="Type your password" required>
+                </div>
+            </div>
+
+            <!-- Forgot Password -->
+            <div class="forgot">
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <!-- Login Button -->
+            <button type="submit">LOGIN</button>
+
+        </form>
+
+        <!-- Social Media -->
+        <div class="social">
+
+            <p>Or Sign Up Using</p>
+
+            <div class="icons">
+
+                <a href="#">
+                    <i class="fa fa-facebook-official" aria-hidden="true"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa fa-twitter-square" aria-hidden="true"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa fa-google" aria-hidden="true"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Sign Up -->
+        <div class="signup">
+
+            <p>Or Sign Up Using</p>
+
+            <a href="#">SIGN UP</a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
